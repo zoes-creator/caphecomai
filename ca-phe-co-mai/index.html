@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cà Phê Cô Mai | Rang mộc, đậm vị, sang từng giọt</title>
+  <meta name="description" content="Cà Phê Cô Mai — hạt Việt rang mộc từng mẻ nhỏ. Tìm hiểu thành phần trong ly cà phê và chọn vị hợp với bạn.">
+  <meta name="theme-color" content="#0b0705">
+  <link rel="icon" href="assets/img/logo-co-mai.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-500-normal-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/be-vietnam-pro-400-normal-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/paper-section.css">
+  <link rel="stylesheet" href="assets/css/hoi-dap.css">
+  <link rel="stylesheet" href="assets/css/trang-chu.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-grain"></span>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="index.html" aria-label="Cà Phê Cô Mai, về trang chủ">
+      <img class="brand-mark" src="assets/img/logo-co-mai.svg" alt="" width="52" height="52">
+      <span class="brand-lockup">
+        <span class="brand-top">CÀ PHÊ</span>
+        <span class="brand-name">Cô Mai</span>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Điều hướng chính">
+      <a href="index.html" class="nav-link is-active" data-nav="home">Trang chủ</a>
+      <a href="thong-tin.html" class="nav-link" data-nav="thong-tin">Thông tin</a>
+      <a href="san-pham.html" class="nav-link" data-nav="san-pham">Mua hàng</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="nut-hoi" data-mo-tro-ly aria-label="Mở trợ lý Cô Mai">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.9 3 3 6.6 3 11c0 2.4 1.2 4.6 3.1 6L5.5 21l3.4-1.6c1 .2 2 .4 3.1.4 5.1 0 9-3.6 9-8s-3.9-8-9-8z"/></svg>
+        <span>Hỏi Cô Mai</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Mở menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" hidden>
+    <div class="mobile-nav-inner">
+      <p class="mono mobile-nav-label">CÀ PHÊ CÔ MAI / SÀI GÒN</p>
+      <nav aria-label="Điều hướng di động">
+        <a href="index.html" data-mobile-link><span>01</span>Trang chủ</a>
+        <a href="thong-tin.html" data-mobile-link><span>02</span>Thông tin</a>
+        <a href="san-pham.html" data-mobile-link><span>03</span>Mua hàng</a>
+      </nav>
+      <p class="mobile-nav-note">Rang mộc từng mẻ nhỏ. Giao trong ngày tại Sài Gòn.</p>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <section id="home" class="trang-chu" aria-labelledby="hero-title">
+      <div class="anh-trang-chu" aria-hidden="true">
+        <img src="assets/img/product-muoi-bien.jpg" alt="">
+      </div>
+
+      <div class="loi-gioi-thieu">
+        <p class="nho-dau">Sài Gòn, rang mộc từ 1998</p>
+        <h1 id="hero-title">Cà Phê <em>Cô Mai</em></h1>
+        <p class="mo-dau">Hạt Việt rang mộc từng mẻ nhỏ. Vị đậm sạch, hậu ngọt tự nhiên, pha chậm mới thấy hết.</p>
+        <div class="nut-chon">
+          <a class="nut-chinh" href="san-pham.html">Chọn vị của bạn <span>↗</span></a>
+          <a class="nut-phu" href="thong-tin.html">Đọc thành phần</a>
+        </div>
+      </div>
+
+      <div class="ghi-ho-so">
+        <span><b>06</b> mẻ rang nhỏ</span>
+        <span><b>18h</b> ủ lạnh</span>
+        <span><b>100%</b> hạt Việt</span>
+      </div>
+
+      <div class="chan-trang">
+        <span class="mono">Menu 2026</span>
+        <a href="thong-tin.html">Vào phần thông tin <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section id="giay-review" class="paper-section" aria-labelledby="paper-title">
+      <div class="paper-bg" aria-hidden="true"><span>ĐẬM VỊ</span></div>
+      <div class="paper-dof" aria-hidden="true"></div>
+      <canvas id="paper-gl" aria-hidden="true"></canvas>
+      <div class="paper-grain" aria-hidden="true"></div>
+      <div class="paper-vignette" aria-hidden="true"></div>
+      <div class="paper-top">
+        <p class="mono">BẢN ĐÁNH GIÁ / 2026</p>
+        <h2 id="paper-title" class="sr-only">Tóm tắt hương vị cà phê Cô Mai</h2>
+      </div>
+      <p class="paper-hint"><b>Kéo</b> để xoay tấm giấy <span class="paper-hint-gap"></span> <b>Di chuột</b> để soi sáng</p>
+    </section>
+  </main>
+
+  <div class="footer-wrap">
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="index.html" aria-label="Cà Phê Cô Mai, về trang chủ">
+        <img class="brand-mark" src="assets/img/logo-co-mai.svg" alt="" width="46" height="46">
+        <span class="brand-lockup"><span class="brand-top">CÀ PHÊ</span><span class="brand-name">Cô Mai</span></span>
+      </a>
+      <p>Rang mộc · Sài Gòn · 2026</p>
+    </div>
+    <nav class="footer-nav" aria-label="Điều hướng chân trang">
+      <a href="index.html">Trang chủ</a>
+      <a href="thong-tin.html">Thông tin</a>
+      <a href="san-pham.html">Mua hàng</a>
+    </nav>
+    <p class="fineprint footer-dev">$ <span class="nebula-word">Developer</span> $ <span class="nebula-word nebula-name"><span class="nebula-letter" style="--i:0">H</span><span class="nebula-letter" style="--i:1">ư</span><span class="nebula-letter" style="--i:2">n</span><span class="nebula-letter" style="--i:3">g</span><span class="nebula-space"> </span><span class="nebula-letter" style="--i:4">Q</span><span class="nebula-letter" style="--i:5">u</span><span class="nebula-letter" style="--i:6">ố</span><span class="nebula-letter" style="--i:7">c</span></span></p>
+  </footer>
+  </div>
+
+  <div class="khung-tro-ly" id="khung-tro-ly" role="dialog" aria-label="Hỏi Cô Mai">
+    <div class="dau-tro-ly">
+      <div class="anh-tro-ly">CM</div>
+      <div>
+        <strong>Hỏi Cô Mai</strong>
+        <span>Có gì cứ hỏi, Cô Mai trả lời liền</span>
+        <span class="trang-thai" id="trang-thai">Đang trực tuyến</span>
+      </div>
+      <button type="button" class="nut-cai-dat" data-mo-cai-dat aria-label="Thêm câu hỏi" title="Hỏi thêm">⚙</button>
+      <button type="button" class="nut-dong-tro-ly" aria-label="Đóng trợ lý">×</button>
+    </div>
+    <div class="cai-dat-ai" id="cai-dat-ai">
+      <p class="ghi-chu-cau-hoi">Cô Mai trả lời cả những câu ngoài thực đơn. Bạn có thể đổi nguồn trả lời ở đây nếu cần.</p>
+      <label for="nguon-tra-loi">Nguồn trả lời</label>
+      <select id="nguon-tra-loi">
+        <option value="mac-dinh">Mặc định</option>
+        <option value="khac">Tuỳ chỉnh</option>
+      </select>
+      <label for="ten-cau-tra-loi">Tên</label>
+      <input id="ten-cau-tra-loi" type="text" value="gemini-3.5-flash-lite" placeholder="gemini-3.5-flash-lite">
+      <label for="khoa-cau-tra-loi">Mã truy cập</label>
+      <input id="khoa-cau-tra-loi" type="password" placeholder="Dán Mã truy cập vào đây">
+      <button type="button" id="luu-cau-tra-loi">Lưu</button>
+    </div>
+    <div class="noi-tro-ly" id="noi-tro-ly"></div>
+    <div class="suggest" aria-label="Câu hỏi gợi ý">
+      <button type="button">Bảng giá</button>
+      <button type="button">Nên mua size nào?</button>
+      <button type="button">Giao hàng</button>
+      <button type="button">Thành phần</button>
+      <button type="button">Liên hệ</button>
+    </div>
+    <div class="nhap-tro-ly">
+      <input id="nhap-tro-ly" type="text" placeholder="Hỏi Cô Mai điều bạn cần…" aria-label="Nhập câu hỏi">
+      <button type="button" id="nut-gui">Gửi</button>
+    </div>
+  </div>
+
+  <div class="nhom-lien-he" aria-label="Liên hệ Cô Mai">
+    <p class="ten-nhom">Liên hệ Cô Mai</p>
+    <div class="nut-mangs">
+      <a class="nut-mang" href="https://zalo.me/84707867649" target="_blank" rel="noopener" data-ten="Zalo" aria-label="Nhắn Zalo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.9 2 3 5.6 3 10c0 2.5 1.3 4.8 3.4 6.3L6 22l3.3-1.7c.9.2 1.8.3 2.7.3 5.1 0 9-3.6 9-8s-3.9-8-9-8z"/><text x="12" y="15" font-size="10" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" fill="#0b0705">Z</text></svg>
+      </a>
+      <a class="nut-mang" href="https://m.me/caphecomoai" target="_blank" rel="noopener" data-ten="Messenger" aria-label="Nhắn Messenger">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.2 2 11.5c0 3 1.4 5.6 3.8 7.3V22l3.3-1.8c.9.2 1.9.4 2.9.4 5.5 0 10-4.2 10-9.5S17.5 2 12 2z"/><path d="M6.8 14.4l3.5-3.7 2.4 2.4 3.7-3.6-3.5 3.8-2.4-2.4z" fill="#0b0705"/></svg>
+      </a>
+      <a class="nut-mang" href="https://discord.gg/caphecomoai" target="_blank" rel="noopener" data-ten="Discord" aria-label="Vào Discord">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 4 4v3a3 3 0 0 1-5.2 2L14 15h-4l-1.8 2A3 3 0 0 1 3 15v-3a4 4 0 0 1 4-4z"/><circle cx="9" cy="12" r="1.05" fill="#0b0705"/><circle cx="15" cy="12" r="1.05" fill="#0b0705"/></svg>
+      </a>
+      <a class="nut-mang" href="tel:+84707867649" data-ten="Gọi ngay" aria-label="Gọi Cô Mai">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.8a1.5 1.5 0 0 1 2.1 0l2.4 2.4a1.5 1.5 0 0 1 0 2.1l-1.3 1.3a12 12 0 0 0 5.6 5.6l1.3-1.3a1.5 1.5 0 0 1 2.1 0l2.4 2.4a1.5 1.5 0 0 1 0 2.1l-1 1a3 3 0 0 1-3.4.5A17 17 0 0 1 2.1 6.2a3 3 0 0 1 .5-3.4z"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
+  <script src="assets/js/hoi-dap.js"></script>
+  <script type="module" src="assets/js/paper.js"></script>
+</body>
+</html>
